@@ -27,6 +27,8 @@ import BottomCtaSection from './components/sections/BottomCtaSection';
 // Set here, not in the root layout, or every page would inherit the home page's canonical.
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
+  // Google Search Console ownership check for https://www.ccomplex.pl/. Keep it after verification.
+  verification: { google: 'mr1nodMolG3Z7aAodCE_V_VFKt6gBMu6p8oL5M4hMwI' },
 };
 
 export default async function Page() {
